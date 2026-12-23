@@ -1,0 +1,1185 @@
+{
+  "apiVersion": 1,
+  "id": "samsung-tv",
+  "name": "Samsung Smart TV",
+  "version": "1.0.0",
+  "intervalSeconds": 15,
+  "samsungTv": true,
+  "settings": [
+    {
+      "key": "tv1-ip",
+      "label": "TV 1 - Adresse IP locale",
+      "type": "text",
+      "required": true
+    },
+    {
+      "key": "tv1-mac",
+      "label": "TV 1 - MAC Ethernet ou Wi-Fi",
+      "type": "text",
+      "required": false
+    },
+    {
+      "key": "tv1-broadcast",
+      "label": "TV 1 - Broadcast WOL (facultatif)",
+      "type": "text",
+      "required": false
+    },
+    {
+      "key": "tv2-ip",
+      "label": "TV 2 - Adresse IP locale",
+      "type": "text",
+      "required": false
+    },
+    {
+      "key": "tv2-mac",
+      "label": "TV 2 - MAC Ethernet ou Wi-Fi",
+      "type": "text",
+      "required": false
+    },
+    {
+      "key": "tv2-broadcast",
+      "label": "TV 2 - Broadcast WOL (facultatif)",
+      "type": "text",
+      "required": false
+    },
+    {
+      "key": "tv3-ip",
+      "label": "TV 3 - Adresse IP locale",
+      "type": "text",
+      "required": false
+    },
+    {
+      "key": "tv3-mac",
+      "label": "TV 3 - MAC Ethernet ou Wi-Fi",
+      "type": "text",
+      "required": false
+    },
+    {
+      "key": "tv3-broadcast",
+      "label": "TV 3 - Broadcast WOL (facultatif)",
+      "type": "text",
+      "required": false
+    },
+    {
+      "key": "tv4-ip",
+      "label": "TV 4 - Adresse IP locale",
+      "type": "text",
+      "required": false
+    },
+    {
+      "key": "tv4-mac",
+      "label": "TV 4 - MAC Ethernet ou Wi-Fi",
+      "type": "text",
+      "required": false
+    },
+    {
+      "key": "tv4-broadcast",
+      "label": "TV 4 - Broadcast WOL (facultatif)",
+      "type": "text",
+      "required": false
+    },
+    {
+      "key": "apps",
+      "label": "IDs d'applications supplémentaires (séparés par des virgules)",
+      "type": "text"
+    }
+  ],
+  "devices": [
+    {
+      "key": "tv1",
+      "name": "Samsung TV 1",
+      "configKey": "tv1-ip",
+      "states": [
+        {
+          "code": "available",
+          "label": "Accessible sur le réseau",
+          "type": "boolean",
+          "unit": ""
+        },
+        {
+          "code": "power",
+          "label": "Allumée",
+          "type": "boolean",
+          "unit": ""
+        },
+        {
+          "code": "paired",
+          "label": "Appairage enregistré",
+          "type": "boolean",
+          "unit": ""
+        },
+        {
+          "code": "volume",
+          "label": "Volume",
+          "type": "integer",
+          "unit": "%"
+        },
+        {
+          "code": "mute",
+          "label": "Son coupé",
+          "type": "boolean",
+          "unit": ""
+        },
+        {
+          "code": "active-app",
+          "label": "Application visible",
+          "type": "text",
+          "unit": ""
+        },
+        {
+          "code": "running-apps",
+          "label": "Applications en arrière-plan",
+          "type": "json",
+          "unit": ""
+        },
+        {
+          "code": "apps",
+          "label": "Applications surveillées",
+          "type": "json",
+          "unit": ""
+        },
+        {
+          "code": "transport",
+          "label": "État lecture DLNA",
+          "type": "text",
+          "unit": ""
+        },
+        {
+          "code": "name",
+          "label": "Nom TV",
+          "type": "text",
+          "unit": ""
+        },
+        {
+          "code": "model",
+          "label": "Modèle",
+          "type": "text",
+          "unit": ""
+        },
+        {
+          "code": "resolution",
+          "label": "Résolution",
+          "type": "text",
+          "unit": ""
+        },
+        {
+          "code": "firmware",
+          "label": "Firmware",
+          "type": "text",
+          "unit": ""
+        },
+        {
+          "code": "ip",
+          "label": "Adresse IP",
+          "type": "text",
+          "unit": ""
+        },
+        {
+          "code": "mac",
+          "label": "Adresse MAC déclarée",
+          "type": "text",
+          "unit": ""
+        }
+      ],
+      "actions": [
+        {
+          "code": "pair",
+          "label": "Associer la TV (autoriser sur l'écran)",
+          "inputType": null
+        },
+        {
+          "code": "on",
+          "label": "Allumer (Wake-on-LAN)",
+          "inputType": null
+        },
+        {
+          "code": "off",
+          "label": "Éteindre",
+          "inputType": null
+        },
+        {
+          "code": "toggle-power",
+          "label": "Basculer alimentation",
+          "inputType": null
+        },
+        {
+          "code": "volume-up",
+          "label": "Volume +",
+          "inputType": null
+        },
+        {
+          "code": "volume-down",
+          "label": "Volume -",
+          "inputType": null
+        },
+        {
+          "code": "set-volume",
+          "label": "Définir le volume (0-100)",
+          "inputType": "integer"
+        },
+        {
+          "code": "toggle-mute",
+          "label": "Basculer son muet",
+          "inputType": null
+        },
+        {
+          "code": "set-mute",
+          "label": "Définir le mode muet",
+          "inputType": "boolean"
+        },
+        {
+          "code": "home",
+          "label": "Accueil",
+          "inputType": null
+        },
+        {
+          "code": "source",
+          "label": "Menu des sources",
+          "inputType": null
+        },
+        {
+          "code": "hdmi",
+          "label": "HDMI",
+          "inputType": null
+        },
+        {
+          "code": "tv",
+          "label": "TV",
+          "inputType": null
+        },
+        {
+          "code": "up",
+          "label": "Haut",
+          "inputType": null
+        },
+        {
+          "code": "down",
+          "label": "Bas",
+          "inputType": null
+        },
+        {
+          "code": "left",
+          "label": "Gauche",
+          "inputType": null
+        },
+        {
+          "code": "right",
+          "label": "Droite",
+          "inputType": null
+        },
+        {
+          "code": "ok",
+          "label": "OK",
+          "inputType": null
+        },
+        {
+          "code": "back",
+          "label": "Retour",
+          "inputType": null
+        },
+        {
+          "code": "exit",
+          "label": "Quitter",
+          "inputType": null
+        },
+        {
+          "code": "menu",
+          "label": "Menu",
+          "inputType": null
+        },
+        {
+          "code": "info",
+          "label": "Informations",
+          "inputType": null
+        },
+        {
+          "code": "guide",
+          "label": "Guide",
+          "inputType": null
+        },
+        {
+          "code": "tools",
+          "label": "Outils",
+          "inputType": null
+        },
+        {
+          "code": "channel-up",
+          "label": "Chaîne suivante",
+          "inputType": null
+        },
+        {
+          "code": "channel-down",
+          "label": "Chaîne précédente",
+          "inputType": null
+        },
+        {
+          "code": "digit",
+          "label": "Chiffre (0-9)",
+          "inputType": "integer"
+        },
+        {
+          "code": "play",
+          "label": "Lecture",
+          "inputType": null
+        },
+        {
+          "code": "pause",
+          "label": "Pause",
+          "inputType": null
+        },
+        {
+          "code": "stop",
+          "label": "Arrêt",
+          "inputType": null
+        },
+        {
+          "code": "rewind",
+          "label": "Retour rapide",
+          "inputType": null
+        },
+        {
+          "code": "forward",
+          "label": "Avance rapide",
+          "inputType": null
+        },
+        {
+          "code": "open-app",
+          "label": "Ouvrir une application (ID)",
+          "inputType": "text"
+        },
+        {
+          "code": "close-app",
+          "label": "Fermer une application (ID)",
+          "inputType": "text"
+        },
+        {
+          "code": "send-key",
+          "label": "Commande KEY_* personnalisée",
+          "inputType": "text"
+        }
+      ]
+    },
+    {
+      "key": "tv2",
+      "name": "Samsung TV 2",
+      "configKey": "tv2-ip",
+      "states": [
+        {
+          "code": "available",
+          "label": "Accessible sur le réseau",
+          "type": "boolean",
+          "unit": ""
+        },
+        {
+          "code": "power",
+          "label": "Allumée",
+          "type": "boolean",
+          "unit": ""
+        },
+        {
+          "code": "paired",
+          "label": "Appairage enregistré",
+          "type": "boolean",
+          "unit": ""
+        },
+        {
+          "code": "volume",
+          "label": "Volume",
+          "type": "integer",
+          "unit": "%"
+        },
+        {
+          "code": "mute",
+          "label": "Son coupé",
+          "type": "boolean",
+          "unit": ""
+        },
+        {
+          "code": "active-app",
+          "label": "Application visible",
+          "type": "text",
+          "unit": ""
+        },
+        {
+          "code": "running-apps",
+          "label": "Applications en arrière-plan",
+          "type": "json",
+          "unit": ""
+        },
+        {
+          "code": "apps",
+          "label": "Applications surveillées",
+          "type": "json",
+          "unit": ""
+        },
+        {
+          "code": "transport",
+          "label": "État lecture DLNA",
+          "type": "text",
+          "unit": ""
+        },
+        {
+          "code": "name",
+          "label": "Nom TV",
+          "type": "text",
+          "unit": ""
+        },
+        {
+          "code": "model",
+          "label": "Modèle",
+          "type": "text",
+          "unit": ""
+        },
+        {
+          "code": "resolution",
+          "label": "Résolution",
+          "type": "text",
+          "unit": ""
+        },
+        {
+          "code": "firmware",
+          "label": "Firmware",
+          "type": "text",
+          "unit": ""
+        },
+        {
+          "code": "ip",
+          "label": "Adresse IP",
+          "type": "text",
+          "unit": ""
+        },
+        {
+          "code": "mac",
+          "label": "Adresse MAC déclarée",
+          "type": "text",
+          "unit": ""
+        }
+      ],
+      "actions": [
+        {
+          "code": "pair",
+          "label": "Associer la TV (autoriser sur l'écran)",
+          "inputType": null
+        },
+        {
+          "code": "on",
+          "label": "Allumer (Wake-on-LAN)",
+          "inputType": null
+        },
+        {
+          "code": "off",
+          "label": "Éteindre",
+          "inputType": null
+        },
+        {
+          "code": "toggle-power",
+          "label": "Basculer alimentation",
+          "inputType": null
+        },
+        {
+          "code": "volume-up",
+          "label": "Volume +",
+          "inputType": null
+        },
+        {
+          "code": "volume-down",
+          "label": "Volume -",
+          "inputType": null
+        },
+        {
+          "code": "set-volume",
+          "label": "Définir le volume (0-100)",
+          "inputType": "integer"
+        },
+        {
+          "code": "toggle-mute",
+          "label": "Basculer son muet",
+          "inputType": null
+        },
+        {
+          "code": "set-mute",
+          "label": "Définir le mode muet",
+          "inputType": "boolean"
+        },
+        {
+          "code": "home",
+          "label": "Accueil",
+          "inputType": null
+        },
+        {
+          "code": "source",
+          "label": "Menu des sources",
+          "inputType": null
+        },
+        {
+          "code": "hdmi",
+          "label": "HDMI",
+          "inputType": null
+        },
+        {
+          "code": "tv",
+          "label": "TV",
+          "inputType": null
+        },
+        {
+          "code": "up",
+          "label": "Haut",
+          "inputType": null
+        },
+        {
+          "code": "down",
+          "label": "Bas",
+          "inputType": null
+        },
+        {
+          "code": "left",
+          "label": "Gauche",
+          "inputType": null
+        },
+        {
+          "code": "right",
+          "label": "Droite",
+          "inputType": null
+        },
+        {
+          "code": "ok",
+          "label": "OK",
+          "inputType": null
+        },
+        {
+          "code": "back",
+          "label": "Retour",
+          "inputType": null
+        },
+        {
+          "code": "exit",
+          "label": "Quitter",
+          "inputType": null
+        },
+        {
+          "code": "menu",
+          "label": "Menu",
+          "inputType": null
+        },
+        {
+          "code": "info",
+          "label": "Informations",
+          "inputType": null
+        },
+        {
+          "code": "guide",
+          "label": "Guide",
+          "inputType": null
+        },
+        {
+          "code": "tools",
+          "label": "Outils",
+          "inputType": null
+        },
+        {
+          "code": "channel-up",
+          "label": "Chaîne suivante",
+          "inputType": null
+        },
+        {
+          "code": "channel-down",
+          "label": "Chaîne précédente",
+          "inputType": null
+        },
+        {
+          "code": "digit",
+          "label": "Chiffre (0-9)",
+          "inputType": "integer"
+        },
+        {
+          "code": "play",
+          "label": "Lecture",
+          "inputType": null
+        },
+        {
+          "code": "pause",
+          "label": "Pause",
+          "inputType": null
+        },
+        {
+          "code": "stop",
+          "label": "Arrêt",
+          "inputType": null
+        },
+        {
+          "code": "rewind",
+          "label": "Retour rapide",
+          "inputType": null
+        },
+        {
+          "code": "forward",
+          "label": "Avance rapide",
+          "inputType": null
+        },
+        {
+          "code": "open-app",
+          "label": "Ouvrir une application (ID)",
+          "inputType": "text"
+        },
+        {
+          "code": "close-app",
+          "label": "Fermer une application (ID)",
+          "inputType": "text"
+        },
+        {
+          "code": "send-key",
+          "label": "Commande KEY_* personnalisée",
+          "inputType": "text"
+        }
+      ]
+    },
+    {
+      "key": "tv3",
+      "name": "Samsung TV 3",
+      "configKey": "tv3-ip",
+      "states": [
+        {
+          "code": "available",
+          "label": "Accessible sur le réseau",
+          "type": "boolean",
+          "unit": ""
+        },
+        {
+          "code": "power",
+          "label": "Allumée",
+          "type": "boolean",
+          "unit": ""
+        },
+        {
+          "code": "paired",
+          "label": "Appairage enregistré",
+          "type": "boolean",
+          "unit": ""
+        },
+        {
+          "code": "volume",
+          "label": "Volume",
+          "type": "integer",
+          "unit": "%"
+        },
+        {
+          "code": "mute",
+          "label": "Son coupé",
+          "type": "boolean",
+          "unit": ""
+        },
+        {
+          "code": "active-app",
+          "label": "Application visible",
+          "type": "text",
+          "unit": ""
+        },
+        {
+          "code": "running-apps",
+          "label": "Applications en arrière-plan",
+          "type": "json",
+          "unit": ""
+        },
+        {
+          "code": "apps",
+          "label": "Applications surveillées",
+          "type": "json",
+          "unit": ""
+        },
+        {
+          "code": "transport",
+          "label": "État lecture DLNA",
+          "type": "text",
+          "unit": ""
+        },
+        {
+          "code": "name",
+          "label": "Nom TV",
+          "type": "text",
+          "unit": ""
+        },
+        {
+          "code": "model",
+          "label": "Modèle",
+          "type": "text",
+          "unit": ""
+        },
+        {
+          "code": "resolution",
+          "label": "Résolution",
+          "type": "text",
+          "unit": ""
+        },
+        {
+          "code": "firmware",
+          "label": "Firmware",
+          "type": "text",
+          "unit": ""
+        },
+        {
+          "code": "ip",
+          "label": "Adresse IP",
+          "type": "text",
+          "unit": ""
+        },
+        {
+          "code": "mac",
+          "label": "Adresse MAC déclarée",
+          "type": "text",
+          "unit": ""
+        }
+      ],
+      "actions": [
+        {
+          "code": "pair",
+          "label": "Associer la TV (autoriser sur l'écran)",
+          "inputType": null
+        },
+        {
+          "code": "on",
+          "label": "Allumer (Wake-on-LAN)",
+          "inputType": null
+        },
+        {
+          "code": "off",
+          "label": "Éteindre",
+          "inputType": null
+        },
+        {
+          "code": "toggle-power",
+          "label": "Basculer alimentation",
+          "inputType": null
+        },
+        {
+          "code": "volume-up",
+          "label": "Volume +",
+          "inputType": null
+        },
+        {
+          "code": "volume-down",
+          "label": "Volume -",
+          "inputType": null
+        },
+        {
+          "code": "set-volume",
+          "label": "Définir le volume (0-100)",
+          "inputType": "integer"
+        },
+        {
+          "code": "toggle-mute",
+          "label": "Basculer son muet",
+          "inputType": null
+        },
+        {
+          "code": "set-mute",
+          "label": "Définir le mode muet",
+          "inputType": "boolean"
+        },
+        {
+          "code": "home",
+          "label": "Accueil",
+          "inputType": null
+        },
+        {
+          "code": "source",
+          "label": "Menu des sources",
+          "inputType": null
+        },
+        {
+          "code": "hdmi",
+          "label": "HDMI",
+          "inputType": null
+        },
+        {
+          "code": "tv",
+          "label": "TV",
+          "inputType": null
+        },
+        {
+          "code": "up",
+          "label": "Haut",
+          "inputType": null
+        },
+        {
+          "code": "down",
+          "label": "Bas",
+          "inputType": null
+        },
+        {
+          "code": "left",
+          "label": "Gauche",
+          "inputType": null
+        },
+        {
+          "code": "right",
+          "label": "Droite",
+          "inputType": null
+        },
+        {
+          "code": "ok",
+          "label": "OK",
+          "inputType": null
+        },
+        {
+          "code": "back",
+          "label": "Retour",
+          "inputType": null
+        },
+        {
+          "code": "exit",
+          "label": "Quitter",
+          "inputType": null
+        },
+        {
+          "code": "menu",
+          "label": "Menu",
+          "inputType": null
+        },
+        {
+          "code": "info",
+          "label": "Informations",
+          "inputType": null
+        },
+        {
+          "code": "guide",
+          "label": "Guide",
+          "inputType": null
+        },
+        {
+          "code": "tools",
+          "label": "Outils",
+          "inputType": null
+        },
+        {
+          "code": "channel-up",
+          "label": "Chaîne suivante",
+          "inputType": null
+        },
+        {
+          "code": "channel-down",
+          "label": "Chaîne précédente",
+          "inputType": null
+        },
+        {
+          "code": "digit",
+          "label": "Chiffre (0-9)",
+          "inputType": "integer"
+        },
+        {
+          "code": "play",
+          "label": "Lecture",
+          "inputType": null
+        },
+        {
+          "code": "pause",
+          "label": "Pause",
+          "inputType": null
+        },
+        {
+          "code": "stop",
+          "label": "Arrêt",
+          "inputType": null
+        },
+        {
+          "code": "rewind",
+          "label": "Retour rapide",
+          "inputType": null
+        },
+        {
+          "code": "forward",
+          "label": "Avance rapide",
+          "inputType": null
+        },
+        {
+          "code": "open-app",
+          "label": "Ouvrir une application (ID)",
+          "inputType": "text"
+        },
+        {
+          "code": "close-app",
+          "label": "Fermer une application (ID)",
+          "inputType": "text"
+        },
+        {
+          "code": "send-key",
+          "label": "Commande KEY_* personnalisée",
+          "inputType": "text"
+        }
+      ]
+    },
+    {
+      "key": "tv4",
+      "name": "Samsung TV 4",
+      "configKey": "tv4-ip",
+      "states": [
+        {
+          "code": "available",
+          "label": "Accessible sur le réseau",
+          "type": "boolean",
+          "unit": ""
+        },
+        {
+          "code": "power",
+          "label": "Allumée",
+          "type": "boolean",
+          "unit": ""
+        },
+        {
+          "code": "paired",
+          "label": "Appairage enregistré",
+          "type": "boolean",
+          "unit": ""
+        },
+        {
+          "code": "volume",
+          "label": "Volume",
+          "type": "integer",
+          "unit": "%"
+        },
+        {
+          "code": "mute",
+          "label": "Son coupé",
+          "type": "boolean",
+          "unit": ""
+        },
+        {
+          "code": "active-app",
+          "label": "Application visible",
+          "type": "text",
+          "unit": ""
+        },
+        {
+          "code": "running-apps",
+          "label": "Applications en arrière-plan",
+          "type": "json",
+          "unit": ""
+        },
+        {
+          "code": "apps",
+          "label": "Applications surveillées",
+          "type": "json",
+          "unit": ""
+        },
+        {
+          "code": "transport",
+          "label": "État lecture DLNA",
+          "type": "text",
+          "unit": ""
+        },
+        {
+          "code": "name",
+          "label": "Nom TV",
+          "type": "text",
+          "unit": ""
+        },
+        {
+          "code": "model",
+          "label": "Modèle",
+          "type": "text",
+          "unit": ""
+        },
+        {
+          "code": "resolution",
+          "label": "Résolution",
+          "type": "text",
+          "unit": ""
+        },
+        {
+          "code": "firmware",
+          "label": "Firmware",
+          "type": "text",
+          "unit": ""
+        },
+        {
+          "code": "ip",
+          "label": "Adresse IP",
+          "type": "text",
+          "unit": ""
+        },
+        {
+          "code": "mac",
+          "label": "Adresse MAC déclarée",
+          "type": "text",
+          "unit": ""
+        }
+      ],
+      "actions": [
+        {
+          "code": "pair",
+          "label": "Associer la TV (autoriser sur l'écran)",
+          "inputType": null
+        },
+        {
+          "code": "on",
+          "label": "Allumer (Wake-on-LAN)",
+          "inputType": null
+        },
+        {
+          "code": "off",
+          "label": "Éteindre",
+          "inputType": null
+        },
+        {
+          "code": "toggle-power",
+          "label": "Basculer alimentation",
+          "inputType": null
+        },
+        {
+          "code": "volume-up",
+          "label": "Volume +",
+          "inputType": null
+        },
+        {
+          "code": "volume-down",
+          "label": "Volume -",
+          "inputType": null
+        },
+        {
+          "code": "set-volume",
+          "label": "Définir le volume (0-100)",
+          "inputType": "integer"
+        },
+        {
+          "code": "toggle-mute",
+          "label": "Basculer son muet",
+          "inputType": null
+        },
+        {
+          "code": "set-mute",
+          "label": "Définir le mode muet",
+          "inputType": "boolean"
+        },
+        {
+          "code": "home",
+          "label": "Accueil",
+          "inputType": null
+        },
+        {
+          "code": "source",
+          "label": "Menu des sources",
+          "inputType": null
+        },
+        {
+          "code": "hdmi",
+          "label": "HDMI",
+          "inputType": null
+        },
+        {
+          "code": "tv",
+          "label": "TV",
+          "inputType": null
+        },
+        {
+          "code": "up",
+          "label": "Haut",
+          "inputType": null
+        },
+        {
+          "code": "down",
+          "label": "Bas",
+          "inputType": null
+        },
+        {
+          "code": "left",
+          "label": "Gauche",
+          "inputType": null
+        },
+        {
+          "code": "right",
+          "label": "Droite",
+          "inputType": null
+        },
+        {
+          "code": "ok",
+          "label": "OK",
+          "inputType": null
+        },
+        {
+          "code": "back",
+          "label": "Retour",
+          "inputType": null
+        },
+        {
+          "code": "exit",
+          "label": "Quitter",
+          "inputType": null
+        },
+        {
+          "code": "menu",
+          "label": "Menu",
+          "inputType": null
+        },
+        {
+          "code": "info",
+          "label": "Informations",
+          "inputType": null
+        },
+        {
+          "code": "guide",
+          "label": "Guide",
+          "inputType": null
+        },
+        {
+          "code": "tools",
+          "label": "Outils",
+          "inputType": null
+        },
+        {
+          "code": "channel-up",
+          "label": "Chaîne suivante",
+          "inputType": null
+        },
+        {
+          "code": "channel-down",
+          "label": "Chaîne précédente",
+          "inputType": null
+        },
+        {
+          "code": "digit",
+          "label": "Chiffre (0-9)",
+          "inputType": "integer"
+        },
+        {
+          "code": "play",
+          "label": "Lecture",
+          "inputType": null
+        },
+        {
+          "code": "pause",
+          "label": "Pause",
+          "inputType": null
+        },
+        {
+          "code": "stop",
+          "label": "Arrêt",
+          "inputType": null
+        },
+        {
+          "code": "rewind",
+          "label": "Retour rapide",
+          "inputType": null
+        },
+        {
+          "code": "forward",
+          "label": "Avance rapide",
+          "inputType": null
+        },
+        {
+          "code": "open-app",
+          "label": "Ouvrir une application (ID)",
+          "inputType": "text"
+        },
+        {
+          "code": "close-app",
+          "label": "Fermer une application (ID)",
+          "inputType": "text"
+        },
+        {
+          "code": "send-key",
+          "label": "Commande KEY_* personnalisée",
+          "inputType": "text"
+        }
+      ]
+    }
+  ]
+}
